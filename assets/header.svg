@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="232" viewBox="0 0 1040 232" role="img" aria-labelledby="name description">
+  <title id="name">Enzo Retamiro</title>
+  <desc id="description">Systems, networks and automation. A network of routes curves across a wireframe globe.</desc>
+  <defs>
+    <linearGradient id="sky">
+      <stop stop-color="#080c14"/>
+      <stop offset=".62" stop-color="#0a1120"/>
+      <stop offset="1" stop-color="#0b1c35"/>
+    </linearGradient>
+    <radialGradient id="sea" cx=".35" cy=".28" r=".74">
+      <stop stop-color="#163d78"/>
+      <stop offset=".55" stop-color="#0d254c"/>
+      <stop offset="1" stop-color="#060e1e"/>
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop offset=".45" stop-color="#2f80ff" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#1664f8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="light">
+      <stop stop-color="#c5e8ff"/>
+      <stop offset=".28" stop-color="#4ca3ff" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#006bff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1" fill="#8dbdff" opacity=".23"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1040" height="232" rx="14"/></clipPath>
+    <clipPath id="horizon"><circle r="175"/></clipPath>
+    <g id="node">
+      <circle r="16" fill="url(#light)"/>
+      <circle r="3" fill="#f3fbff"/>
+    </g>
+    <g id="parallels" fill="none" stroke="#7ab9ff" stroke-width="1">
+      <path d="M-173 -24 Q0 32 173 -24 M-163 -64 Q0 -11 163 -64 M-142 -104 Q0 -60 142 -104 M-107 -139 Q0 -107 107 -139 M-63 -164 Q0 -147 63 -164"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1040" height="232" fill="url(#sky)"/>
+    <rect x="538" width="502" height="232" fill="url(#dots)"/>
+    <g transform="translate(848 169)">
+      <circle r="274" fill="url(#halo)"/>
+      <ellipse rx="254" ry="64" transform="rotate(-18)" fill="none" stroke="#468def" stroke-opacity=".5"/>
+      <circle r="175" fill="url(#sea)" stroke="#5096ff" stroke-width="2"/>
+      <g clip-path="url(#horizon)" transform="rotate(19)" opacity=".42">
+        <g fill="none" stroke="#7ab9ff">
+          <ellipse rx="32" ry="175"/><ellipse rx="90" ry="175"/>
+          <ellipse rx="136" ry="175"/><ellipse rx="165" ry="175"/>
+          <path d="M-175 14 Q0 74 175 14 M-166 54 Q0 109 166 54 M-149 93 Q0 143 149 93"/>
+        </g>
+        <use href="#parallels"/>
+      </g>
+      <g fill="none" stroke="#7bbaff" stroke-width="1.6">
+        <path d="M-155 52 Q-105 -120 -29 -80 Q49 -191 139 -89 M-29 -80 Q-13 -6 92 32 M-29 -80 Q-118 -225 -171 -22" />
+        <path opacity=".6" d="M-241 79 Q-91 128 113 -23 Q186 -81 241 -83 M-117 -120 Q-61 -148 -29 -80 Q27 -112 113 -23 M113 -23 Q78 -34 48 -139"/>
+      </g>
+      <use href="#node" x="-155" y="52"/><use href="#node" x="-117" y="-120"/>
+      <use href="#node" x="48" y="-139"/><use href="#node" x="139" y="-89"/>
+      <use href="#node" x="113" y="-23"/><use href="#node" x="92" y="32"/>
+      <use href="#node" x="-171" y="-22"/>
+      <circle cx="-29" cy="-80" r="13" stroke="#7cb5ff" fill="#2278fc" stroke-width="1.3"/>
+      <use href="#node" transform="translate(-29 -80) scale(1.7)"/>
+    </g>
+    <g font-family="Inter, Helvetica, Arial, sans-serif">
+      <text x="46" y="116" font-size="72" font-weight="700" letter-spacing="-3.2" fill="#f9fbff">Enzo Retamiro<tspan fill="#448dff">.</tspan></text>
+      <text x="49" y="165" font-size="31" letter-spacing="-.5" fill="#c6d6ee">Systems, networks &amp; automation</text>
+    </g>
+  </g>
+</svg>
