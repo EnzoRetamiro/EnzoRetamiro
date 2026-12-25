@@ -8,11 +8,11 @@ I’m looking for infrastructure and cloud operations roles in Europe. I speak E
 
 ## Infrastructure projects
 
-### [ReVault](https://github.com/EnzoRetamiro/revault) &nbsp; [![Recovery tests](https://github.com/EnzoRetamiro/revault/actions/workflows/ci.yml/badge.svg)](https://github.com/EnzoRetamiro/revault/actions/workflows/ci.yml)
+### [ReVault](https://github.com/EnzoRetamiro/revault) &nbsp; [![Daily restore drill](https://github.com/EnzoRetamiro/revault/actions/workflows/daily-restore.yml/badge.svg)](https://github.com/EnzoRetamiro/revault/actions/workflows/daily-restore.yml)
 
-What would you check after PostgreSQL says a restore succeeded? In my test shop, an order and its payment agree down to the cent. Both are wrong. Recalculating the total from the line items catches it.
+I built ReVault in Go to practise restoring PostgreSQL backups in Docker. In one test, I added a cent to an order total and its payment. The amounts still matched. Adding up the items in the order caught the error.
 
-I built ReVault in Go to restore PostgreSQL backups in isolated Docker containers and run read-only SQL checks. It reports which checks failed and how long each stage took.
+Every morning, [GitHub Actions](https://github.com/EnzoRetamiro/revault/actions/workflows/daily-restore.yml) runs that test on two backups of the same 1,000 sample orders. Both must restore successfully. The original must pass all 16 SQL checks, and only the order total check should fail on the altered copy.
 
 [Try the one-cent failure](https://github.com/EnzoRetamiro/revault#run-both-drills) &nbsp;·&nbsp; [11 recovery scenarios](https://github.com/EnzoRetamiro/revault/blob/main/docs/testing.md#scenario-matrix) &nbsp;·&nbsp; [Benchmark with one million orders](https://github.com/EnzoRetamiro/revault/blob/main/docs/benchmarks.md)
 
